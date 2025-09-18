@@ -1,0 +1,13 @@
+Array
+(
+    [user] => Array
+        (
+            [id] => 11
+            [name] => chiboy
+            [email] => kingsley16@gmail.com
+            [password] => $2y$10$x90C1vsdN3N7UsVD2RxG/OtIXkLWCAv3NJ5CSAev0Z8diI.VDQhHW
+            [created_at] => 2025-07-17 10:06:19
+            [role] => mentee
+        )
+
+)
